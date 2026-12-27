@@ -41,3 +41,7 @@ Run the following command from this directory. The tests exercise mask selection
 ~~~text
 py -3 -I -B test_launcher.py
 ~~~
+
+## License
+
+These [usage notes](https://github.com/ChenyiV0606/nightreign-affinity-launcher/blob/main/USAGE.md) © 2026 [ChenyiV0606](https://github.com/ChenyiV0606) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([full text](LICENSE-CC-BY-4.0.txt)). The launcher, tests and command scripts are covered by the [MIT License](LICENSE).

@@ -80,3 +80,12 @@ If you see `0xE` and want to try the idea, read [the setup and recovery notes](U
 The whole game loses access to one logical processor for that session. This may hurt performance elsewhere. The scripts use the normal Steam launch path, query the game read-only, and install no files into it. I can't guarantee compatibility with future updates or anti-cheat policies.
 
 I'm sharing a troubleshooting lead and a Python example. The public version generalizes path detection and mask calculation. It passed isolated tests and a read-only Steam check. My gameplay experience is with the original local version. If you only take one idea from this, compare a hitch with **where a ready thread was allowed to run**.
+
+## Licenses
+
+Copyright © 2026 [ChenyiV0606](https://github.com/ChenyiV0606).
+
+- **Code** — The Python launcher, tests and Windows command scripts are licensed under the [MIT License](LICENSE).
+- **Writing** — This article, its [Chinese version](README.zh-CN.md) and the [usage notes](USAGE.md) are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). The [full license text](LICENSE-CC-BY-4.0.txt) is included.
+
+When sharing or adapting the writing, credit ChenyiV0606, link to [the original project](https://github.com/ChenyiV0606/nightreign-affinity-launcher) and the license, and indicate any changes. Third-party works linked here retain their own terms.
